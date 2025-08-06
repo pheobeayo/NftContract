@@ -1,0 +1,27 @@
+{
+  "name": "NFT Name #1",
+  "description": "This is a unique NFT with special properties and traits.",
+  "image": "https://your-cdn.com/images/1.png",
+  "external_url": "https://your-website.com/token/1",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Blue"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Power Level",
+      "value": 85,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Created",
+      "value": 1672531200,
+      "display_type": "date"
+    }
+  ],
+  "animation_url": "https://your-cdn.com/animations/1.mp4"
+}
